@@ -1,0 +1,64 @@
+# Cofre do Obsidian (notas privadas, nunca vão para o GitHub)
+PingDex-cerebro/
+
+# Instruções locais (privadas, não vão para o GitHub)
+CLAUDE.md
+CLAUDE.local.md
+.claude/
+
+# Dependências
+node_modules/
+
+# Expo
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+
+# Pastas nativas geradas pelo Expo (prebuild)
+/ios
+/android
+
+# Metro
+.metro-health-check*
+
+# Arquivos de assinatura e certificados (segredos)
+*.jks
+*.p8
+*.p12
+*.key
+*.pem
+*.mobileprovision
+google-services.json
+GoogleService-Info.plist
+
+# Variáveis de ambiente (chaves e senhas)
+.env
+.env.*
+!.env.example
+
+# Supabase (arquivos locais/temporários)
+supabase/.temp/
+supabase/.branches/
+
+# TypeScript
+*.tsbuildinfo
+
+# Logs
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+*.log
+
+# Arquivos de merge
+*.orig.*
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores e ferramentas
+.vscode/*
+!.vscode/extensions.json
+.idea/
