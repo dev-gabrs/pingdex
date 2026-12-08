@@ -41,6 +41,7 @@ GoogleService-Info.plist
 # Supabase (arquivos locais/temporários)
 supabase/.temp/
 supabase/.branches/
+supabase/signing_keys.json
 
 # TypeScript
 *.tsbuildinfo
